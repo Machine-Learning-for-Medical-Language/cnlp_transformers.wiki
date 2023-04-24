@@ -3,7 +3,7 @@ We will have a mostly in-person hackathon in Boston the week of June 5-9 (exact 
 
 # High priority 
 * TM - Get arbitrary multiple task/multiple dataset invocations working (#137, #138)
-* AD - Warned dataclasses (#46)
+* AD - DAPT implementation
 * EG - Add a flag so that --do_eval can print out gold labels in a separate column in predictions file for easier error analysis (no issue yet)
 * WZ - Implement --do_predict to write outputs for all task types (no issue yet)
 * SW - Create script for transforming label studio export outputs into cnlpt input format for MDRs
@@ -11,8 +11,8 @@ We will have a mostly in-person hackathon in Boston the week of June 5-9 (exact 
 # Medium priority
 * TM - Clean up train_system (move arguments into separate file)
 * TM - Add cnlpt version to model config
+* AD - Warned dataclasses (#46)
 * DZ - Finalize concept normalization (#3)
-* AD - DAPT implementation
 * EG - Use pipelines? (#60)
 * MG - Update docker models
 * WZ - Model selection score argument (#96)
