@@ -6,6 +6,7 @@ We will have a mostly in-person hackathon in Boston the week of June 5-9 (exact 
 * AD - Warned dataclasses (#46)
 * EG - Add a flag so that --do_eval can print out gold labels in a separate column in predictions file for easier error analysis (no issue yet)
 * WZ - Implement --do_predict to write outputs for all task types (no issue yet)
+* SW - Create script for transforming label studio export outputs into cnlpt input format for MDRs
 
 # Medium priority
 * TM - Clean up train_system (move arguments into separate file)
