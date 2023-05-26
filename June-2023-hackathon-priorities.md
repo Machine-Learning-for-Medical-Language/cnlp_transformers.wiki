@@ -1,4 +1,4 @@
-We will have a mostly in-person hackathon in Boston the week of June 5-9 (exact date pending). The goal will be to get close to a 0.6 release that can be completed within a week or so of the hackathon (if not same day). This page can be used to document priorities for the hackathon for different individuals. I will make some suggestions here but feel free to move around.
+We will have a mostly in-person hackathon in Boston on June 7 12-4 PM. The goal will be to get close to a 0.6 release that can be completed within a week or so of the hackathon (if not same day). This page can be used to document priorities for the hackathon for different individuals. I will make some suggestions here but feel free to move around.
 
 
 # High priority 
