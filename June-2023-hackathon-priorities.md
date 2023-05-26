@@ -9,7 +9,7 @@ We will have a mostly in-person hackathon in Boston on June 7 12-4 PM. The goal 
 * SW - Create script for transforming label studio export outputs into cnlpt input format for MDRs
 
 # Medium priority
-* TM - Clean up train_system (move arguments into separate file)
+* ~~TM - Clean up train_system (move arguments into separate file)~~
 * TM - Add cnlpt version to model config
 * AD - Warned dataclasses (#46)
 * DZ - Finalize concept normalization (#3)
