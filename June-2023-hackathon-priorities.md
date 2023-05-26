@@ -10,7 +10,7 @@ We will have a mostly in-person hackathon in Boston on June 7 12-4 PM. The goal 
 
 # Medium priority
 * ~~TM - Clean up train_system (move arguments into separate file)~~
-* TM - Add cnlpt version to model config
+* ~~TM - Add cnlpt version to model config~~
 * AD - Warned dataclasses (#46)
 * DZ - Finalize concept normalization (#3)
 * EG - Use pipelines? (#60)
