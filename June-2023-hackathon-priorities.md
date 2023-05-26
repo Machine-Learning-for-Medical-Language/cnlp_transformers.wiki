@@ -2,7 +2,7 @@ We will have a mostly in-person hackathon in Boston on June 7 12-4 PM. The goal 
 
 
 # High priority 
-* TM - Get arbitrary multiple task/multiple dataset invocations working (#137, #138)
+* ~~TM - Get arbitrary multiple task/multiple dataset invocations working (#137, #138)~~
 * AD - DAPT implementation
 * EG - Add a flag so that --do_eval can print out gold labels in a separate column in predictions file for easier error analysis (no issue yet)
 * WZ - Implement --do_predict to write outputs for all task types (no issue yet)
