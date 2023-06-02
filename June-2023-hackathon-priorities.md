@@ -14,7 +14,7 @@ We will have a mostly in-person hackathon in Boston on June 7 12-4 PM. The goal 
 * ~~TM - Add cnlpt version to model config~~
 * TM - Check version number when reading models and do something intelligent
 * AD - Warned dataclasses (#46)
-* DZ - Finalize concept normalization (#3)
+* DX - Finalize concept normalization (#3)
 * EG - Use pipelines? (#60)
 * WZ - Model selection score argument (#96)
 
