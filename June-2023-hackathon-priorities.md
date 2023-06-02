@@ -2,6 +2,7 @@ We will have a mostly in-person hackathon in Boston on June 7 12-4 PM. The goal 
 
 
 # High priority 
+* TM - Update docker models and implement new general models
 * ~~TM - Get arbitrary multiple task/multiple dataset invocations working (#137, #138)~~
 * AD - DAPT implementation
 * EG - Add a flag so that --do_eval can print out gold labels in a separate column in predictions file for easier error analysis (no issue yet)
@@ -15,7 +16,6 @@ We will have a mostly in-person hackathon in Boston on June 7 12-4 PM. The goal 
 * AD - Warned dataclasses (#46)
 * DZ - Finalize concept normalization (#3)
 * EG - Use pipelines? (#60)
-* MG - Update docker models
 * WZ - Model selection score argument (#96)
 
 # Low priority
