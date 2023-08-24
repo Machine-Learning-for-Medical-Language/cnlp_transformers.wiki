@@ -8,4 +8,5 @@ Aug 24 hackathon (online)
   - missing/insufficient docstrings
 - [ ] create an inventory of tests that we need to write
 - [ ] browse the documentation and see what's missing
-  - [x] both ~~README~~ and readthedocs.io
+  - [x] README 
+  - [ ] readthedocs.io
