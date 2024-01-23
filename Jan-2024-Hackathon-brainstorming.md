@@ -17,7 +17,7 @@ Generating some options for folks to work on if they want to (feel free to edit/
 * Code/repo for writing temporal graph outputs to files
 
 ## Eli:
-* 
+* Wrappers for current rest api annotators around the new generalized rest api
 
 ## Yingya:
 * sequential fine-tuning code check-in
