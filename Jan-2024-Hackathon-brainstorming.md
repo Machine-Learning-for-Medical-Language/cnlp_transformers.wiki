@@ -13,6 +13,9 @@ Generating some options for folks to work on if they want to (feel free to edit/
 ## Susmitha:
 * Get generative models running on e2
 
+## Spencer:
+* Code/repo for writing temporal graph outputs to files
+
 ## Eli:
 * 
 
